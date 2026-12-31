@@ -1,0 +1,5 @@
+{
+  "formatVersion": 1,
+  "payload": "{\"schemaVersion\":1,\"revision\":1,\"entries\":[{\"kind\":\"camera\",\"name\":\"Canon EOS R50\",\"make\":\"Canon\",\"model\":\"EOS R50\",\"cameraDesign\":\"interchangeable\",\"id\":\"canon-eos-r50\"},{\"kind\":\"lens\",\"name\":\"Canon RF-S 18–45mm F4.5–6.3 IS STM\",\"make\":\"Canon\",\"model\":\"RF-S18-45mm F4.5-6.3 IS STM\",\"cameraDesign\":null,\"id\":\"canon-rfs-18-45\"}]}",
+  "signature": "f5742d20a726be70ea24d74f4de250d7fa7f12328e4cc2214d6c26dd7026a2e86bd7b95e6bcf2a197ae25202f6397aaf2e0742fbfef376c2f8866c01a9915c06"
+}
